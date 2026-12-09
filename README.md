@@ -21,8 +21,6 @@ Dataset\_3 consists of 4,617 potential victim contracts, 43,051 potential malici
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/TSE.2023.3271417) · [Google Scholar](https://scholar.google.com/scholar?q=%22Demystifying+Random+Number+in+Ethereum+Smart+Contract%3A+Taxonomy%2C+Vulnerability+Identification%2C+and+Attack+Detection%22)
 
 ```bibtex
