@@ -18,3 +18,20 @@ Dataset\_1 contains 34 smart contracts reported to possess the random number bug
 Dataset\_2 includes a total of 214 smart contracts that do not have random number vulnerabilities.
 
 Dataset\_3 consists of 4,617 potential victim contracts, 43,051 potential malicious contracts, and 49,951 suspicious transactions for experiments.
+
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1109/TSE.2023.3271417).
+
+```bibtex
+@article{qian2023demystifying,
+  title = {Demystifying Random Number in {Ethereum} Smart Contract: Taxonomy, Vulnerability Identification, and Attack Detection},
+  author = {Qian, Peng and He, Jianting and Lu, Lingling and Wu, Siwei and Lu, Zhipeng and Wu, Lei and Zhou, Yajin and He, Qinming},
+  journal = {IEEE Transactions on Software Engineering},
+  year = {2023},
+  volume = {49},
+  number = {7},
+  pages = {3793--3810},
+  doi = {10.1109/TSE.2023.3271417}
+}
+```
